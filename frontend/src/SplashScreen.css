@@ -1,0 +1,106 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.splash-screen {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #080b2d, #17105c, #071c50);
+  color: white;
+  overflow: hidden;
+}
+
+.splash-content {
+  text-align: center;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+.logo-icon {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+.briefcase {
+  font-size: 90px;
+  color: #ffffff;
+}
+
+.trend-icon {
+  position: absolute;
+  font-size: 45px;
+  color: #a855f7;
+  right: -25px;
+  top: -20px;
+}
+
+.logo-text {
+  font-size: 75px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: white;
+}
+
+.logo-text span {
+  background: linear-gradient(90deg, #a855f7, #3b82f6);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.tagline {
+  font-size: 20px;
+  margin-top: 12px;
+  color: #d8d8f5;
+}
+
+.loader {
+  width: 38px;
+  height: 38px;
+  border: 4px solid #555;
+  border-top: 4px solid #a855f7;
+  border-radius: 50%;
+  margin: 35px auto 12px;
+  animation: spin 1s linear infinite;
+}
+
+.loading-text {
+  color: #c9c9ed;
+  font-size: 15px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 600px) {
+  .logo-text {
+    font-size: 50px;
+  }
+
+  .briefcase {
+    font-size: 65px;
+  }
+
+  .tagline {
+    font-size: 14px;
+  }
+}
