@@ -12,8 +12,14 @@ app.get("/", (req, res) => {
     res.send("JobNexa backend is running");
 });
 
-const PORT = process.env.PORT || 5000;
+// Export app for Vercel
+module.exports = app;
 
-app.listen(PORT, () => {
-    console.log(`JobNexa server is running on PORT ${PORT}`);
-});
+// Run locally
+if (require.main === module) {
+    const PORT = process.env.PORT || 5000;
+
+    app.listen(PORT, () => {
+        console.log(`JobNexa server is running on PORT ${PORT}`);
+    });
+}
